@@ -1,0 +1,1 @@
+# Kelompok_12_JaringanSyarafTiruan
